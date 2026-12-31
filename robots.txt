@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /manage
-Sitemap: https://debatefoster.org/sitemap.xml
